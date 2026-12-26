@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://tallylearn.netlify.app/sitemap.xml
+Sitemap: https://tally-one-pied.vercel.app/sitemap.xml
